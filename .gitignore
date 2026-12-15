@@ -1,0 +1,8 @@
+# Production exporter lives here for publish_dashboard.py but is
+# versioned in the private muse-scripts repo
+# (dashboard-prototype/export_dashboard_data.py, byte-identical
+# 2026-12-15). This Pages repo serves public data only; exporter
+# code (strategy-layer handling) must not be published here.
+export_dashboard_data.py
+__pycache__/
+prototype-screenshot.png
